@@ -1,0 +1,10 @@
+{
+  "name": "What Is This?",
+  "description": "Identify objects and surroundings instantly using your phone's camera and Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
